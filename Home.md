@@ -1,4 +1,4 @@
-
+# Welcome
 ***
 Добро пожаловать на самый подробный гайд и ответы на вопросы посвещенный прошитому Nintendo Switch.
 
@@ -15,7 +15,7 @@
 
 Мои контакты для дальнейших правок или вопросов:
 
-Telegram - https://t.me/k1gsss
+[Telegram](https://t.me/k1gsss)
 
 Discord - _keggs
 
