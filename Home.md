@@ -28,7 +28,7 @@
 * [У меня не запускаются игры после того как обновился на 1.9 [чифир](https://docs.google.com/document/u/0/d/16hTgzan8DNfzfttIZNMi-4GiUPw_Gn07KxrC8nVbT_g/edit)](https://github.com/k1gs/NSX-Wiki-/wiki/Про-4IFIR#у-меня-не-запускаются-игры-после-того-как-обновился-на-19-чифир)
 * [После установки чифира и удаления папок у меня не работает разгон, как быть?](https://github.com/k1gs/NSX-Wiki-/wiki/Про-4IFIR#после-установки-чифира-и-удаления-папок-у-меня-не-работает-разгон-как-быть-sys-clk-is-not-running)
 * [Не работает разгон в семи-сток](https://github.com/k1gs/NSX-Wiki-/wiki/Про-4IFIR#не-работает-разгон-в-семи-сток)
-* [После неудачного разгона не запускаеться [cfw](https://docs.google.com/document/u/0/d/16hTgzan8DNfzfttIZNMi-4GiUPw_Gn07KxrC8nVbT_g/edit) как быть?](https://github.com/k1gs/NSX-Wiki-/wiki/Про-4IFIR#после-неудачного-разгона-не-запускаеться-cfw-как-быть)
+* [После неудачного разгона не запускаеться как быть?](https://github.com/k1gs/NSX-Wiki-/wiki/Про-4IFIR#после-неудачного-разгона-не-запускаеться-cfw-как-быть)
 * [Как узнать какая у меня память?](https://github.com/k1gs/NSX-Wiki-/wiki/Про-4IFIR#как-узнать-какая-у-меня-память)
 
 
