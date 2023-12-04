@@ -61,11 +61,17 @@ P.S У меня имеется полностью переведенный ви�
 Для простоты:
 
 `[Stock (semi-stock + kip)]`
+
 `fss0=atmosphere/package3`
+
 `emummc_force_disable=1`
+
 `cal0blank=0`
+
 `kip1=atmosphere/kips/*`
+
 `logopath=bootloader/res/4tock.bmp`
+
 `{}`
 
 После чего в hekate в меню кнопки launch у вас появиться новый способ запуска который будет называться **Stock (semi-stock + kip).**
