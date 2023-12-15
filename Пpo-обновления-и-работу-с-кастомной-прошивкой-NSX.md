@@ -131,8 +131,16 @@
 
 * Переместить с заменой если предложит
 
+# Ошибка при запуске: SD card is ExFat
 
+![](https://i.imgur.com/vX45ywW.png)
 
+Переформатируйте карту в Fat32 с размером кластера в 64 кб, используя программу [Rufus](https://github.com/pbatard/rufus/releases)
 
+# Ошибка при запуске: Unknown pkg1 version
+
+![](https://i.imgur.com/MmDDIDl.png)
+
+Обновите вашу сборку, это ошибка говорит о старой версии
 
 
