@@ -1,6 +1,6 @@
 # Только прошил консоль что делать? Куда нажимать? Что устанавливать? 
 
-* Создание [эмунанда](https://docs.google.com/document/d/16hTgzan8DNfzfttIZNMi-4GiUPw_Gn07KxrC8nVbT_g/edit)
+### Создание [эмунанда](https://docs.google.com/document/d/16hTgzan8DNfzfttIZNMi-4GiUPw_Gn07KxrC8nVbT_g/edit)
 
 Требования к этому:
 
